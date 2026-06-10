@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Design for NZ Tradies & Local Businesses — codeq</title>
+<meta name="description" content="Professional website design for NZ tradies, dental clinics, cleaners and local businesses. Mobile-first, Google-ready, live in 2 weeks. Get a free mockup.">
+<meta name="keywords" content="website design New Zealand, web design for tradies NZ, website for local business NZ, NZ tradie website, dental clinic website NZ, cleaning business website NZ, local SEO New Zealand, Google Business setup NZ, affordable website design NZ, web design Auckland Wellington Christchurch">
+<link rel="canonical" href="https://nz.codeq.tech/"}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#111210;
+  --ink-2:#4a4a44;
+  --ink-3:#888880;
+  --bg:#F7F6F2;
+  --bg-2:#EEECEA;
+  --bg-3:#E4E2DC;
+  --accent:#2A6B4F;
+  --accent-light:#EAF3ED;
+  --accent-mid:#3D8B64;
+  --warn:#C45C1A;
+  --warn-light:#FDF0E8;
+  --border:#D8D6CF;
+  --radius:10px;
+  --radius-lg:16px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--border);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-logo{font-family:'Fraunces',serif;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-0.5px}
+.nav-logo span{color:var(--accent)}
+.nav-cta{background:var(--accent);color:#fff;padding:8px 18px;border-radius:var(--radius);font-size:14px;font-weight:500;text-decoration:none;transition:background .15s}
+.nav-cta:hover{background:var(--accent-mid)}
+
+/* HERO */
+.hero{padding:80px 5% 72px;max-width:920px;margin:0 auto}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--accent-light);color:var(--accent);font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px;margin-bottom:28px;border:1px solid #C2DECE}
+.hero-eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex-shrink:0;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+h1{font-family:'Fraunces',serif;font-size:clamp(36px,6vw,62px);line-height:1.1;letter-spacing:-1.5px;color:var(--ink);margin-bottom:24px;font-weight:600}
+h1 em{font-style:italic;color:var(--accent)}
+.hero-sub{font-size:18px;color:var(--ink-2);line-height:1.65;max-width:560px;margin-bottom:36px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:48px}
+.btn-primary{background:var(--accent);color:#fff;padding:13px 26px;border-radius:var(--radius);font-size:15px;font-weight:500;text-decoration:none;transition:background .15s;display:inline-flex;align-items:center;gap:8px}
+.btn-primary:hover{background:var(--accent-mid)}
+.btn-secondary{background:transparent;color:var(--ink);padding:13px 26px;border-radius:var(--radius);font-size:15px;font-weight:500;text-decoration:none;border:1px solid var(--border);transition:background .15s}
+.btn-secondary:hover{background:var(--bg-2)}
+.hero-trust{display:flex;gap:24px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--ink-3)}
+.trust-item svg{flex-shrink:0;color:var(--accent)}
+
+/* PAIN STRIP */
+.pain-strip{background:var(--warn-light);border-top:1px solid #F0CDB5;border-bottom:1px solid #F0CDB5;padding:20px 5%}
+.pain-strip-inner{max-width:920px;margin:0 auto;display:flex;align-items:flex-start;gap:14px}
+.pain-icon{font-size:22px;flex-shrink:0;margin-top:1px}
+.pain-text{font-size:14px;color:#7A3810;line-height:1.6}
+.pain-text strong{font-weight:600;color:var(--warn)}
+
+/* NICHES */
+.section{padding:72px 5%;max-width:920px;margin:0 auto}
+.section-label{font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px}
+h2{font-family:'Fraunces',serif;font-size:clamp(28px,4vw,40px);letter-spacing:-0.8px;line-height:1.15;color:var(--ink);margin-bottom:8px;font-weight:600}
+.section-sub{font-size:16px;color:var(--ink-2);margin-bottom:40px;max-width:480px}
+.niche-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.niche-card{background:var(--bg-2);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;transition:border-color .15s,background .15s}
+.niche-card:hover{border-color:#B0ADA5;background:#EAEAE5}
+.niche-icon{width:40px;height:40px;border-radius:10px;background:var(--accent-light);display:flex;align-items:center;justify-content:center;margin-bottom:16px;border:1px solid #C2DECE}
+.niche-icon svg{width:20px;height:20px;color:var(--accent)}
+.niche-card h3{font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.niche-card p{font-size:14px;color:var(--ink-2);line-height:1.6;margin-bottom:14px}
+.niche-price{font-size:13px;font-weight:500;color:var(--accent);background:var(--accent-light);padding:4px 10px;border-radius:999px;display:inline-block}
+
+/* WHAT YOU GET */
+.what-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.what-grid{grid-template-columns:1fr}}
+.what-item{display:flex;align-items:flex-start;gap:12px;background:var(--bg-2);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+.what-check{width:22px;height:22px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.what-check svg{width:11px;height:11px;color:#fff}
+.what-item-text h4{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:3px}
+.what-item-text p{font-size:13px;color:var(--ink-2);line-height:1.5}
+
+/* HOW IT WORKS */
+.steps{display:flex;flex-direction:column;gap:0}
+.step{display:flex;gap:20px;padding:28px 0;border-bottom:1px solid var(--border)}
+.step:last-child{border-bottom:none}
+.step-num{font-family:'Fraunces',serif;font-size:32px;color:var(--bg-3);font-weight:600;line-height:1;flex-shrink:0;width:40px;margin-top:2px}
+.step-body h3{font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.step-body p{font-size:14px;color:var(--ink-2);line-height:1.6}
+.step-tag{display:inline-block;font-size:11px;font-weight:500;padding:3px 8px;border-radius:999px;background:var(--accent-light);color:var(--accent);margin-top:8px;border:1px solid #C2DECE}
+
+/* PRICING */
+.pricing-card{background:#fff;border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:32px;max-width:520px}
+.pricing-card.featured{border-color:var(--accent);background:var(--accent-light)}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.price-header{margin-bottom:20px}
+.price-label{font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+.price-amount{font-family:'Fraunces',serif;font-size:42px;font-weight:600;color:var(--ink);letter-spacing:-1px;line-height:1}
+.price-amount span{font-size:18px;color:var(--ink-2);font-family:'Inter',sans-serif;font-weight:400}
+.price-desc{font-size:14px;color:var(--ink-2);margin-top:6px}
+.price-divider{height:1px;background:var(--border);margin:20px 0}
+.price-features{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.price-feat{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--ink-2)}
+.price-feat svg{flex-shrink:0;margin-top:2px;color:var(--accent)}
+.price-note{font-size:12px;color:var(--ink-3);margin-top:12px;line-height:1.5}
+
+/* SOCIAL PROOF */
+.proof-strip{background:var(--bg-2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:32px 5%}
+.proof-inner{max-width:920px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px}
+.proof-stat{text-align:center}
+.proof-num{font-family:'Fraunces',serif;font-size:36px;font-weight:600;color:var(--accent);letter-spacing:-1px}
+.proof-label{font-size:13px;color:var(--ink-2);margin-top:4px}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;background:none;border:none;padding:18px 20px;text-align:left;font-size:15px;font-weight:500;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:background .15s}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q svg{flex-shrink:0;transition:transform .2s;color:var(--ink-3)}
+.faq-q.open svg{transform:rotate(45deg)}
+.faq-a{font-size:14px;color:var(--ink-2);line-height:1.7;padding:0 20px;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-a.open{max-height:200px;padding:0 20px 18px}
+
+/* CTA SECTION */
+.cta-section{background:var(--accent);padding:64px 5%;text-align:center}
+.cta-section h2{color:#fff;margin-bottom:12px}
+.cta-section p{color:rgba(255,255,255,.8);font-size:16px;margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto}
+.btn-white{background:#fff;color:var(--accent);padding:13px 28px;border-radius:var(--radius);font-size:15px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:opacity .15s}
+.btn-white:hover{opacity:.9}
+.cta-note{color:rgba(255,255,255,.6);font-size:13px;margin-top:16px}
+
+/* FOOTER */
+footer{background:var(--bg-2);border-top:1px solid var(--border);padding:28px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:gap;gap:12px}
+.footer-logo{font-family:'Fraunces',serif;font-size:17px;color:var(--ink);text-decoration:none}
+.footer-logo span{color:var(--accent)}
+.footer-right{font-size:13px;color:var(--ink-3)}
+.footer-right a{color:var(--ink-2);text-decoration:none}
+.footer-right a:hover{color:var(--ink)}
+
+/* RESPONSIVE */
+@media(max-width:640px){
+  .hero{padding:52px 5% 48px}
+  .hero-actions{flex-direction:column;align-items:flex-start}
+  .btn-primary,.btn-secondary{width:100%;justify-content:center}
+  .what-grid{grid-template-columns:1fr}
+  .proof-inner{grid-template-columns:1fr 1fr}
+  footer{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">codeq<span>.nz</span></a>
+  <a href="#contact" class="nav-cta">Get a free quote</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span>Now accepting NZ clients</span>
+  </div>
+  <h1>Get found on Google.<br><em>Get more calls.</em></h1>
+  <p class="hero-sub">We build professional websites for NZ tradies, dental clinics, cleaning businesses, and local services — so customers searching in your area find you first, not your competitors.</p>
+  <div class="hero-actions">
+    <a href="#contact" class="btn-primary">
+      Get a free mockup
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <a href="#how-it-works" class="btn-secondary">See how it works</a>
+  </div>
+  <div class="hero-trust">
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      Live in 2 weeks
+    </div>
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      Free mockup before you commit
+    </div>
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      Fixed price, no surprises
+    </div>
+    <div class="trust-item">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      Mobile-first &amp; Google-ready
+    </div>
+  </div>
+</section>
+
+<!-- PAIN STRIP -->
+<div class="pain-strip">
+  <div class="pain-strip-inner">
+    <span class="pain-icon">💡</span>
+    <p class="pain-text"><strong>Here's what's happening right now:</strong> When someone in your area searches "dentist near me," "cleaner in Auckland," or "landscaper in Christchurch" — Google shows whoever has the best website first. Only 35% of NZ businesses actively use SEO, which means showing up on page one is still very achievable for local trades and services — if you have a proper site.</p>
+  </div>
+</div>
+
+<!-- NICHES -->
+<section class="section">
+  <p class="section-label">Who we help</p>
+  <h2>Website design for NZ local businesses</h2>
+  <p class="section-sub">We specialise in a handful of industries — so we know exactly what your customers need to see before they pick up the phone.</p>
+  <div class="niche-grid">
+    <div class="niche-card">
+      <div class="niche-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <h3>Dental &amp; physio clinics</h3>
+      <p>Online booking, services, meet-the-team, and Google reviews — everything a new patient needs to choose your clinic over the one down the road. Ranks for "dentist in [suburb]" searches.</p>
+      <span class="niche-price">Get a free quote →</span>
+    </div>
+    <div class="niche-card">
+      <div class="niche-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+      </div>
+      <h3>Cleaning businesses</h3>
+      <p>Your reviews are brilliant — but people searching "house cleaning Auckland" or "end of tenancy cleaner Wellington" can't find you. A proper website changes that immediately.</p>
+      <span class="niche-price">Get a free quote →</span>
+    </div>
+    <div class="niche-card">
+      <div class="niche-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+      </div>
+      <h3>Landscapers &amp; gardeners</h3>
+      <p>Showcase your work with photos, list your services, and rank for "landscaper in [your suburb]" searches — so homeowners find you when they're ready to hire.</p>
+      <span class="niche-price">Get a free quote →</span>
+    </div>
+    <div class="niche-card">
+      <div class="niche-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      </div>
+      <h3>Other trades &amp; services</h3>
+      <p>Plumbers, electricians, mechanics, hair salons — if you're a local NZ business that relies on customers finding you nearby, we can help you show up and stand out.</p>
+      <span class="niche-price">Get a free quote →</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section style="padding:0 5% 72px;max-width:920px;margin:0 auto">
+  <p class="section-label">What's included</p>
+  <h2>Everything your website needs.<br>Nothing it doesn't.</h2>
+  <p class="section-sub" style="margin-bottom:32px">Every build includes the same core set — website, local SEO, and Google Business. One fixed price, no add-ons pushed on you.</p>
+  <div class="what-grid">
+    <div class="what-item">
+      <div class="what-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div class="what-item-text"><h4>5-page professional website</h4><p>Home, Services, About, Gallery, Contact — every page built to convert visitors into enquiries.</p></div>
+    </div>
+    <div class="what-item">
+      <div class="what-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div class="what-item-text"><h4>Mobile-first design</h4><p>Over 65% of NZ web traffic comes from mobile. Your site looks and works perfectly on every device.</p></div>
+    </div>
+    <div class="what-item">
+      <div class="what-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div class="what-item-text"><h4>Google Business Profile setup</h4><p>We set up or optimise your Google Business listing so you appear in local map searches and "near me" results.</p></div>
+    </div>
+    <div class="what-item">
+      <div class="what-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div class="what-item-text"><h4>Local SEO built in</h4><p>Your suburb, city, and service keywords baked into every page — so you rank when someone searches for your trade nearby.</p></div>
+    </div>
+    <div class="what-item">
+      <div class="what-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div class="what-item-text"><h4>Enquiry &amp; quote form</h4><p>Leads land straight in your inbox the moment someone fills in the form. No missed calls, no lost jobs.</p></div>
+    </div>
+    <div class="what-item">
+      <div class="what-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <div class="what-item-text"><h4>Google reviews displayed</h4><p>Your hard-earned reviews shown on every page — the fastest way to build trust with someone who's never heard of you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<div class="proof-strip">
+  <div class="proof-inner">
+    <div class="proof-stat">
+      <div class="proof-num">2 wks</div>
+      <div class="proof-label">Average time to go live</div>
+    </div>
+    <div class="proof-stat">
+      <div class="proof-num">65%+</div>
+      <div class="proof-label">NZ web traffic is mobile</div>
+    </div>
+    <div class="proof-stat">
+      <div class="proof-num">46%</div>
+      <div class="proof-label">Of Google searches are local</div>
+    </div>
+    <div class="proof-stat">
+      <div class="proof-num">Fixed</div>
+      <div class="proof-label">Price — quoted upfront</div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how-it-works">
+  <p class="section-label">The process</p>
+  <h2>From first email to live website — in 4 steps</h2>
+  <p class="section-sub" style="margin-bottom:32px">You don't need to know anything about websites. We handle everything.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <h3>Free 15-minute call</h3>
+        <p>We learn about your business, your location, and the customers you want to reach. No tech talk, no pressure. You'll know the exact price before anything starts.</p>
+        <span class="step-tag">Book via email or Calendly</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <h3>We send you a free mockup</h3>
+        <p>Before you pay a cent, we show you exactly what your homepage will look like — built with your real logo, photos, and services. You approve it, then we build it.</p>
+        <span class="step-tag">Free — no obligation whatsoever</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <h3>We build it — live in 2 weeks</h3>
+        <p>Once you're happy and pay 50% upfront, we get to work. You get a private preview link to review the full site before anything goes live. One round of revisions is included.</p>
+        <span class="step-tag">Fixed 2-week timeline, always</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <h3>Go live and start getting found</h3>
+        <p>We launch your site, complete your Google Business Profile setup, and verify everything is indexed correctly so you start appearing in local search results. Pay the remaining 50% on launch day.</p>
+        <span class="step-tag">Support included after launch</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding:0 5% 72px;max-width:920px;margin:0 auto">
+  <p class="section-label">Common questions</p>
+  <h2>Things people usually ask</h2>
+  <p class="section-sub" style="margin-bottom:32px">Honest answers, no fluff.</p>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        I'm not tech-savvy at all. Will I be able to manage this?
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-a">Yes — we build on platforms that are dead simple to update. Changing your phone number or adding a photo takes 2 minutes. And if you ever get stuck, just email us.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        Where are you based?
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-a">We're a remote-first studio. We work exclusively with NZ businesses online — everything is handled in English over email and video call. Invoices are in NZD and paid securely via Stripe or bank transfer.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        What if I already have a Facebook page — do I still need a website?
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-a">Facebook is great for staying in touch with existing followers — but it doesn't rank on Google. When someone searches "cleaner in Takapuna" or "dentist near me," Facebook pages don't appear the same way a proper website does. You need both.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        How long does it take to show up on Google after launch?
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-a">Google typically indexes a new site within 1–2 weeks of launch. Local SEO results — ranking for "[your trade] in [your suburb]" — usually start showing within 4–8 weeks. The Google Business Profile we set up often appears in map results even faster.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">
+        How do I pay, and are there ongoing costs?
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <div class="faq-a">50% upfront, 50% when the site goes live — all in NZD via Stripe or bank transfer. Hosting costs around NZD $20–30/month, paid directly to the hosting provider (not us). We also offer optional ongoing SEO support if you want to keep climbing Google — but that's entirely your call.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <h2 style="font-family:'Fraunces',serif;font-size:clamp(28px,4vw,40px);letter-spacing:-.8px;line-height:1.15;font-weight:600">Ready to get found on Google?</h2>
+  <p>Tell us about your business and we'll send you a free website mockup within 48 hours — built with your actual logo and services. No strings attached.</p>
+  <a href="mailto:hello@codeq.tech?subject=Website enquiry — NZ local business" class="btn-white">
+    Email us — hello@codeq.tech
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2-2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+  </a>
+  <p class="cta-note">We respond within 24 hours. Free mockup, no obligation.</p>
+</section>
+
+<footer>
+  <a href="https://codeq.tech" class="footer-logo">codeq<span>.nz</span></a>
+  <div class="footer-right">
+    Part of <a href="https://codeq.tech" target="_blank">codeq.tech</a> &nbsp;·&nbsp; hello@codeq.tech &nbsp;·&nbsp; © 2026
+  </div>
+</footer>
+
+<script>
+function toggleFaq(btn){
+  const ans=btn.nextElementSibling;
+  const isOpen=ans.classList.contains('open');
+  document.querySelectorAll('.faq-a.open').forEach(a=>a.classList.remove('open'));
+  document.querySelectorAll('.faq-q.open').forEach(b=>b.classList.remove('open'));
+  if(!isOpen){ans.classList.add('open');btn.classList.add('open')}
+}
+</script>
+</body>
+</html>
